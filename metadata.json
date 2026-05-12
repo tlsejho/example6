@@ -1,0 +1,6 @@
+{
+  "name": "Secret Seat Picker",
+  "description": "A smart classroom seating arrangement tool for teachers with hidden constraints and HWP export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
